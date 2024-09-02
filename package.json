@@ -6,10 +6,13 @@
     "android": "react-native run-android",
     "ios": "react-native run-ios",
     "lint": "eslint .",
-    "start": "react-native start",
+    "start": "node init && react-native start",
     "test": "jest"
   },
   "dependencies": {
+    "axios": "^1.6.7",
+    "expo": "^50.0.20",
+    "npx": "^10.2.2",
     "react": "18.2.0",
     "react-native": "0.73.2"
   },
